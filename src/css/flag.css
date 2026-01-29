@@ -1,0 +1,5 @@
+.holiday-action-btn.active {
+  color: red;         
+  border-color: red;   
+  background-color: #ffe5e5; 
+}
